@@ -1,0 +1,3 @@
+add_lunch_combo lineage_K10a40-user
+add_lunch_combo lineage_K10a40-userdebug
+add_lunch_combo lineage_K10a40-eng
